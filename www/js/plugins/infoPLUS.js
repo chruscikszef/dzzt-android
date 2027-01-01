@@ -91,6 +91,7 @@
                          " - Zaaktualizowano wersję gry w porcie\n" +
 						 " - Poprawiono działanie funkcji 16:9 i dopasowania ekranu\n" +
 						 " - Dodano opcję dotyczącą rozmycia ekranu\n" +
+						 " - Dodano testową opcję dokładnego ustawienia poziomu głośności\n" +
 						 " - Naprawiono parę błędów\n" +
                          "I to by było narazie na tyle!\n\n" +
                          "Miłej Gry!";

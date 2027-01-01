@@ -1,5 +1,5 @@
 {
-    "name": "",
+    "name": "Dzień z życia TekLaga",
     "main": "index.html",
     "js-flags": "--expose-gc",
     "window": {

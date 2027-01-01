@@ -22,5 +22,6 @@ var $plugins =
 {"name":"infowmenu","status":true,"description":"Dodaje tekst autora i wersji na ekran tytułowy (RPG Maker MV).","parameters":{"Author Text":"Twórca: GalaxyLIVAN","Version Text":"Wersja 1.0","Font Size":"22"}},
 {"name":"infoPLUS","status":true,"description":"Dodaje przycisk w ustawieniach z informacjami o grze (z możliwością przewijania scrollem lub paluchem :ilikeit:)","parameters":{}},
 {"name":"ExitGameMobileEditionV2","status":true,"description":"Dodaje przycisk wyjścia do menu głównego i menu w grze (Kompatybilny z Androidem).","parameters":{"ButtonText":"Wyjście z gry"}},
-{"name":"TouchOKFixv2","status":true,"description":"","parameters":{}}
+{"name":"TouchOKFixv2","status":true,"description":"","parameters":{}},
+{"name":"CustomVolumeStep","status":true,"description":"v1.2.1 Przełącznik \"Dokł. ustawienie głośności\" (Wł./Wył.), krok co 1% i szybkie przewijanie.","parameters":{"Option Name":"Dokł. ustawienie głośności (fun. testowa)","Default Enabled":"false","Volume Step":"1","Standard Step":"20","Hold Delay Frames":"22","Hold Repeat Interval":"3","Hold Step Multiplier":"1"}}
 ];
